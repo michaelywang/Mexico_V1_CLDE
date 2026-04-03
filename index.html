@@ -1,0 +1,1354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>México · July 31 – August 9, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --terra: #B84C2E;
+    --terra-light: #D4674A;
+    --gold: #C49A3C;
+    --gold-light: #E8C060;
+    --green: #2A5C3F;
+    --green-light: #3D7A56;
+    --navy: #1C2B3A;
+    --cream: #FAF6EF;
+    --cream-dark: #F0E9DC;
+    --ink: #1E1A16;
+    --muted: #6B5F54;
+    --card-bg: #FFFFFF;
+    --card-border: rgba(180,140,100,0.18);
+    --shadow: rgba(30,20,10,0.10);
+    --nav-bg: rgba(250,246,239,0.96);
+    --section-alt: #F5EDE0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --terra: #D4674A;
+      --terra-light: #E07C5C;
+      --gold: #D4A84A;
+      --gold-light: #ECC96C;
+      --green: #4A9669;
+      --green-light: #5DB07E;
+      --navy: #A8C4D8;
+      --cream: #1A1410;
+      --cream-dark: #221C16;
+      --ink: #F0E9DC;
+      --muted: #A89880;
+      --card-bg: #231D17;
+      --card-border: rgba(180,140,80,0.20);
+      --shadow: rgba(0,0,0,0.35);
+      --nav-bg: rgba(26,20,16,0.97);
+      --section-alt: #1F1914;
+    }
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; font-size: 16px; }
+
+  body {
+    font-family: 'Outfit', sans-serif;
+    background: var(--cream);
+    color: var(--ink);
+    line-height: 1.65;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: var(--nav-bg);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--card-border);
+    display: flex; align-items: center; gap: 0;
+    padding: 0 24px;
+    height: 54px;
+    overflow-x: auto;
+  }
+  nav::-webkit-scrollbar { display: none; }
+  .nav-brand {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--terra);
+    white-space: nowrap;
+    margin-right: 20px;
+    letter-spacing: 0.02em;
+  }
+  nav a {
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-decoration: none;
+    padding: 0 14px;
+    white-space: nowrap;
+    transition: color 0.2s;
+    height: 54px;
+    display: flex; align-items: center;
+    border-bottom: 2px solid transparent;
+  }
+  nav a:hover { color: var(--terra); border-bottom-color: var(--terra); }
+
+  /* ── HERO ── */
+  .hero {
+    margin-top: 54px;
+    min-height: 88vh;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    position: relative;
+    overflow: hidden;
+    background: var(--cream-dark);
+    text-align: center;
+    padding: 80px 24px;
+  }
+  .hero-pattern {
+    position: absolute; inset: 0;
+    opacity: 0.06;
+    background-image:
+      repeating-linear-gradient(45deg, var(--terra) 0, var(--terra) 1px, transparent 0, transparent 50%),
+      repeating-linear-gradient(-45deg, var(--gold) 0, var(--gold) 1px, transparent 0, transparent 50%);
+    background-size: 30px 30px;
+  }
+  .hero-deco {
+    position: absolute; inset: 0;
+    background: radial-gradient(ellipse 60% 50% at 50% 40%, transparent 30%, var(--cream-dark) 90%);
+  }
+  .hero-badge {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--terra);
+    border: 1.5px solid var(--terra);
+    border-radius: 40px;
+    padding: 5px 18px;
+    margin-bottom: 28px;
+    position: relative;
+    animation: fadeUp 0.6s ease both;
+  }
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(3.5rem, 9vw, 7.5rem);
+    font-weight: 300;
+    line-height: 0.95;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    position: relative;
+    animation: fadeUp 0.7s 0.1s ease both;
+    margin-bottom: 10px;
+  }
+  .hero h1 em {
+    font-style: italic;
+    color: var(--terra);
+  }
+  .hero-sub {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.35rem;
+    font-weight: 300;
+    color: var(--muted);
+    letter-spacing: 0.05em;
+    position: relative;
+    animation: fadeUp 0.7s 0.2s ease both;
+    margin-bottom: 36px;
+  }
+  .hero-meta {
+    display: flex; gap: 32px; justify-content: center; flex-wrap: wrap;
+    position: relative;
+    animation: fadeUp 0.7s 0.3s ease both;
+  }
+  .hero-chip {
+    display: flex; align-items: center; gap: 8px;
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 8px;
+    padding: 10px 18px;
+    font-size: 0.82rem;
+    font-weight: 500;
+    box-shadow: 0 2px 12px var(--shadow);
+  }
+  .hero-chip .icon { font-size: 1.1rem; }
+  .hero-scroll {
+    position: absolute; bottom: 32px; left: 50%; transform: translateX(-50%);
+    animation: bounce 2s 1s infinite;
+    font-size: 1.4rem;
+    opacity: 0.45;
+  }
+
+  /* ── SECTIONS ── */
+  section { padding: 80px 0; }
+  section:nth-child(even) { background: var(--section-alt); }
+  .container { max-width: 1080px; margin: 0 auto; padding: 0 28px; }
+
+  .section-header {
+    display: flex; align-items: baseline; gap: 20px;
+    margin-bottom: 48px;
+    border-bottom: 1px solid var(--card-border);
+    padding-bottom: 18px;
+  }
+  .section-label {
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--terra);
+    white-space: nowrap;
+  }
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.5rem;
+    font-weight: 400;
+    color: var(--ink);
+    line-height: 1.1;
+  }
+  .section-note {
+    margin-left: auto;
+    font-size: 0.8rem;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+
+  /* ── TIMELINE / ITINERARY ── */
+  .timeline { display: flex; flex-direction: column; gap: 0; }
+  .day-card {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 0;
+    border-bottom: 1px solid var(--card-border);
+    padding: 28px 0;
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity 0.5s, transform 0.5s;
+  }
+  .day-card.visible { opacity: 1; transform: none; }
+  .day-card:last-child { border-bottom: none; }
+  .day-date {
+    padding-right: 28px;
+    padding-top: 4px;
+    border-right: 2px solid var(--card-border);
+    position: relative;
+  }
+  .day-date::after {
+    content: '';
+    position: absolute; right: -6px; top: 8px;
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    background: var(--terra);
+    border: 2px solid var(--cream);
+  }
+  .day-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    font-weight: 300;
+    color: var(--terra);
+    line-height: 1;
+  }
+  .day-month {
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .day-weekday {
+    font-size: 0.7rem;
+    color: var(--muted);
+    margin-top: 2px;
+  }
+  .day-body { padding-left: 28px; }
+  .day-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 10px;
+  }
+  .day-tag {
+    display: inline-block;
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 2px 10px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+    margin-right: 6px;
+  }
+  .tag-travel { background: rgba(180,76,46,0.12); color: var(--terra); }
+  .tag-wedding { background: rgba(196,154,60,0.15); color: var(--gold); }
+  .tag-explore { background: rgba(42,92,63,0.12); color: var(--green); }
+  .tag-options { background: rgba(28,43,58,0.10); color: var(--navy); }
+  .day-items { list-style: none; display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
+  .day-items li {
+    display: flex; gap: 10px; align-items: flex-start;
+    font-size: 0.88rem;
+    color: var(--ink);
+  }
+  .day-items li .dot { color: var(--terra); margin-top: 4px; flex-shrink: 0; font-size: 0.6rem; }
+  .day-options {
+    margin-top: 14px;
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 10px;
+    padding: 14px 18px;
+  }
+  .day-options-title {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 10px;
+  }
+  .option-item {
+    display: flex; gap: 10px; align-items: flex-start;
+    font-size: 0.85rem;
+    margin-bottom: 8px;
+  }
+  .option-item:last-child { margin-bottom: 0; }
+  .opt-label {
+    display: inline-block;
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    background: var(--gold);
+    color: white;
+    border-radius: 4px;
+    padding: 1px 7px;
+    margin-top: 2px;
+    flex-shrink: 0;
+  }
+
+  /* ── CARDS GRID ── */
+  .cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
+  .card {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 2px 16px var(--shadow);
+    transition: transform 0.25s, box-shadow 0.25s;
+  }
+  .card:hover { transform: translateY(-3px); box-shadow: 0 8px 32px var(--shadow); }
+  .card-stripe {
+    height: 5px;
+  }
+  .stripe-terra { background: linear-gradient(90deg, var(--terra), var(--terra-light)); }
+  .stripe-gold { background: linear-gradient(90deg, var(--gold), var(--gold-light)); }
+  .stripe-green { background: linear-gradient(90deg, var(--green), var(--green-light)); }
+  .stripe-navy { background: linear-gradient(90deg, var(--navy), #3a8cc7); }
+  .card-body { padding: 22px 24px; }
+  .card-icon { font-size: 2rem; margin-bottom: 12px; }
+  .card-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 6px;
+  }
+  .card-sub { font-size: 0.8rem; color: var(--muted); margin-bottom: 14px; font-weight: 500; letter-spacing: 0.04em; }
+  .card-text { font-size: 0.86rem; color: var(--ink); line-height: 1.6; }
+  .card-list { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+  .card-list li { display: flex; gap: 8px; align-items: flex-start; font-size: 0.84rem; }
+  .card-list li::before { content: '→'; color: var(--terra); font-size: 0.75rem; margin-top: 3px; flex-shrink: 0; }
+
+  /* ── FLIGHTS TABLE ── */
+  .flights-section .cards-grid { grid-template-columns: 1fr 1fr; }
+  @media (max-width: 680px) { .flights-section .cards-grid { grid-template-columns: 1fr; } }
+  .flight-card { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 14px; padding: 24px; }
+  .flight-route {
+    display: flex; align-items: center; gap: 12px;
+    margin-bottom: 16px;
+  }
+  .flight-iata {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    font-weight: 600;
+    color: var(--ink);
+    line-height: 1;
+  }
+  .flight-arrow { color: var(--terra); font-size: 1.2rem; flex: 1; text-align: center; }
+  .flight-meta { font-size: 0.78rem; color: var(--muted); margin-bottom: 12px; }
+  .flight-opts { display: flex; flex-direction: column; gap: 8px; }
+  .flight-opt {
+    background: var(--section-alt);
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 0.82rem;
+  }
+  .flight-opt-airline { font-weight: 600; color: var(--terra); margin-bottom: 2px; }
+  .flight-opt-detail { color: var(--muted); font-size: 0.78rem; }
+
+  /* ── HOTELS ── */
+  .hotel-card { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 14px; overflow: hidden; }
+  .hotel-thumb {
+    height: 80px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 2.5rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .hotel-body { padding: 18px 22px; }
+  .hotel-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 4px;
+  }
+  .hotel-neighborhood { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--terra); margin-bottom: 10px; }
+  .hotel-stars { color: var(--gold); font-size: 0.75rem; }
+  .hotel-tags { display: flex; flex-wrap: wrap; gap: 5px; margin: 10px 0; }
+  .hotel-tag { background: var(--section-alt); border-radius: 20px; padding: 2px 10px; font-size: 0.72rem; color: var(--muted); font-weight: 500; }
+  .hotel-desc { font-size: 0.83rem; color: var(--muted); line-height: 1.55; }
+  .hotel-price { font-size: 0.78rem; font-weight: 600; color: var(--green); margin-top: 10px; }
+
+  /* ── HIGHLIGHTS / ACTIVITIES ── */
+  .highlights-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; }
+  .highlight {
+    display: flex; gap: 16px; align-items: flex-start;
+    padding: 18px 20px;
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    transition: border-color 0.2s;
+  }
+  .highlight:hover { border-color: var(--terra); }
+  .highlight-icon { font-size: 1.6rem; flex-shrink: 0; }
+  .highlight-name { font-weight: 600; font-size: 0.9rem; color: var(--ink); margin-bottom: 4px; }
+  .highlight-desc { font-size: 0.8rem; color: var(--muted); line-height: 1.5; }
+  .highlight-badge {
+    display: inline-block;
+    font-size: 0.62rem; font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 1px 8px;
+    border-radius: 20px;
+    margin-bottom: 6px;
+  }
+  .badge-must { background: rgba(180,76,46,0.12); color: var(--terra); }
+  .badge-day { background: rgba(196,154,60,0.15); color: var(--gold); }
+  .badge-food { background: rgba(42,92,63,0.12); color: var(--green); }
+
+  /* ── PRACTICAL INFO ── */
+  .practical-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
+  .pcard {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 14px;
+    padding: 24px;
+  }
+  .pcard-header { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+  .pcard-icon { font-size: 1.6rem; }
+  .pcard-title { font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; font-weight: 600; color: var(--ink); }
+  .pcard-items { display: flex; flex-direction: column; gap: 8px; }
+  .pcard-item { display: flex; gap: 10px; align-items: flex-start; font-size: 0.83rem; color: var(--ink); }
+  .pcard-item .pi { color: var(--terra); flex-shrink: 0; font-weight: 700; font-size: 0.8rem; margin-top: 2px; }
+  .pcard-item strong { color: var(--ink); font-weight: 600; }
+  .tip-box {
+    margin-top: 12px;
+    background: rgba(180,76,46,0.06);
+    border-left: 3px solid var(--terra);
+    border-radius: 0 6px 6px 0;
+    padding: 10px 14px;
+    font-size: 0.82rem;
+    color: var(--ink);
+    line-height: 1.55;
+  }
+
+  /* ── WEDDING SECTION ── */
+  .wedding-banner {
+    background: linear-gradient(135deg, var(--terra) 0%, #8B2A12 50%, var(--gold) 100%);
+    border-radius: 18px;
+    padding: 40px 44px;
+    color: white;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 32px;
+  }
+  .wedding-banner::before {
+    content: '';
+    position: absolute; inset: 0;
+    background-image: repeating-linear-gradient(45deg, rgba(255,255,255,0.03) 0, rgba(255,255,255,0.03) 1px, transparent 0, transparent 20px);
+    background-size: 20px 20px;
+  }
+  .wb-label { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.7; margin-bottom: 8px; }
+  .wb-title { font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; font-weight: 300; line-height: 1.2; margin-bottom: 6px; }
+  .wb-venue { font-size: 0.9rem; opacity: 0.85; margin-bottom: 20px; }
+  .wb-details { display: flex; flex-wrap: wrap; gap: 16px; }
+  .wb-detail { display: flex; align-items: center; gap: 8px; background: rgba(255,255,255,0.12); border-radius: 8px; padding: 8px 16px; font-size: 0.82rem; backdrop-filter: blur(4px); }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--cream-dark);
+    border-top: 1px solid var(--card-border);
+    padding: 48px 28px;
+    text-align: center;
+  }
+  .footer-title { font-family: 'Cormorant Garamond', serif; font-size: 1.8rem; font-weight: 300; color: var(--terra); margin-bottom: 8px; }
+  .footer-note { font-size: 0.82rem; color: var(--muted); max-width: 500px; margin: 0 auto; line-height: 1.6; }
+
+  /* ── DIVIDER ── */
+  .wave-divider { text-align: center; margin: 24px 0; color: var(--card-border); font-size: 1.4rem; letter-spacing: 8px; opacity: 0.6; }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+  @keyframes bounce { 0%,100% { transform: translateX(-50%) translateY(0); } 50% { transform: translateX(-50%) translateY(8px); } }
+
+  /* ── UTILITIES ── */
+  .text-terra { color: var(--terra); }
+  .text-gold { color: var(--gold); }
+  .text-muted { color: var(--muted); font-size: 0.85rem; }
+  .mt-8 { margin-top: 8px; }
+  .mt-16 { margin-top: 16px; }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  @media (max-width: 640px) { .two-col { grid-template-columns: 1fr; } }
+
+  /* Smooth scroll offset for fixed nav */
+  section { scroll-margin-top: 62px; }
+
+  /* Table styles */
+  table { width: 100%; border-collapse: collapse; font-size: 0.84rem; margin-top: 16px; }
+  th { text-align: left; padding: 10px 14px; background: var(--section-alt); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+  td { padding: 10px 14px; border-bottom: 1px solid var(--card-border); vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  td strong { color: var(--ink); }
+
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <span class="nav-brand">🇲🇽 México 2026</span>
+  <a href="#overview">Overview</a>
+  <a href="#itinerary">Itinerary</a>
+  <a href="#flights">Flights</a>
+  <a href="#hotels">Hotels</a>
+  <a href="#cdmx">Mexico City</a>
+  <a href="#gdl">Guadalajara</a>
+  <a href="#practical">Practical</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero" id="overview">
+  <div class="hero-pattern"></div>
+  <div class="hero-deco"></div>
+  <div class="hero-badge">A Wedding &amp; An Adventure</div>
+  <h1>Viva<br><em>México</em></h1>
+  <p class="hero-sub">July 31 – August 9 · 2026 · Michael &amp; Brother</p>
+  <div class="hero-meta">
+    <div class="hero-chip"><span class="icon">📍</span> Chatham, NJ → Mexico City → Guadalajara → Home</div>
+    <div class="hero-chip"><span class="icon">🗓️</span> 10 Days · 2 Cities</div>
+    <div class="hero-chip"><span class="icon">💒</span> Wedding at Casino Español</div>
+    <div class="hero-chip"><span class="icon">🗣️</span> Spanish &amp; English</div>
+  </div>
+  <div class="hero-scroll">↓</div>
+</div>
+
+<!-- WEDDING -->
+<section id="wedding" style="padding: 60px 0;">
+  <div class="container">
+    <div class="wedding-banner">
+      <div class="wb-label">The Occasion</div>
+      <div class="wb-title">Wedding Celebration<br>at Casino Español de México</div>
+      <div class="wb-venue">📍 Isabel La Católica 29, Centro Histórico, Mexico City</div>
+      <div class="wb-details">
+        <div class="wb-detail">🥂 Welcome Event — Friday, July 31</div>
+        <div class="wb-detail">💍 Wedding — Saturday, August 1</div>
+        <div class="wb-detail">🏛️ Historic venue since 1863</div>
+        <div class="wb-detail">🎊 Centro Histórico, CDMX</div>
+      </div>
+    </div>
+    <p class="text-muted">The Casino Español de México is a stunning Baroque-inspired venue in the heart of the historic center — ideal for exploring the area before and after the celebrations. Dress: expect smart/formal attire for the evening events; Mexicans dress up for weddings. August nights can be warm (~18–22°C) so a light jacket or blazer layers well. The venue is 10–15 minutes by Uber from the Condesa/Roma/Polanco hotel districts.</p>
+  </div>
+</section>
+
+<!-- ITINERARY -->
+<section id="itinerary">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Day by Day</span>
+      <h2 class="section-title">Full Itinerary</h2>
+      <span class="section-note">10 days · Jul 31 – Aug 9</span>
+    </div>
+
+    <div class="timeline">
+
+      <!-- DAY 1 -->
+      <div class="day-card">
+        <div class="day-date">
+          <div class="day-num">31</div>
+          <div class="day-month">Jul</div>
+          <div class="day-weekday">Friday</div>
+        </div>
+        <div class="day-body">
+          <div class="day-title">Departure + Welcome Event</div>
+          <span class="day-tag tag-travel">Travel</span>
+          <span class="day-tag tag-wedding">Wedding</span>
+          <ul class="day-items">
+            <li><span class="dot">●</span> Early morning: Take NJ Transit or rideshare from Chatham → EWR (≈35 min). Check in early at airport.</li>
+            <li><span class="dot">●</span> Morning flight: EWR → MEX (~5h 30m direct options available). Arrive early-mid afternoon.</li>
+            <li><span class="dot">●</span> Arrival at AICM Terminal 1 (international). Purchase eSIM or grab a Telcel SIM at the airport. Take authorized airport taxi or Uber to hotel.</li>
+            <li><span class="dot">●</span> Check in, freshen up, get oriented. Get some local pesos at the hotel or a bank ATM.</li>
+            <li><span class="dot">●</span> Evening: <strong>Wedding Welcome Event</strong> at or near Casino Español de México. Celebrate!</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- DAY 2 -->
+      <div class="day-card">
+        <div class="day-date">
+          <div class="day-num">1</div>
+          <div class="day-month">Aug</div>
+          <div class="day-weekday">Saturday</div>
+        </div>
+        <div class="day-body">
+          <div class="day-title">Wedding Day 🎊</div>
+          <span class="day-tag tag-wedding">Wedding</span>
+          <ul class="day-items">
+            <li><span class="dot">●</span> Morning at leisure — explore nearby Centro Histórico or rest.</li>
+            <li><span class="dot">●</span> <strong>Wedding ceremony and reception</strong> at Casino Español de México. Isabel La Católica 29, Centro Histórico. Be there early for photos.</li>
+            <li><span class="dot">●</span> Enjoy the evening — Mexican weddings are legendary for music, food, dancing, and going late. Book an Uber in advance for the ride back (surge pricing possible late night).</li>
+          </ul>
+          <div class="tip-box">💡 Pro tip: Mexico City sits at 2,240m (7,350 ft) elevation. Alcohol hits harder here, especially the first day. Pace yourself and drink extra water — dehydration and altitude headaches are common for new arrivals.</div>
+        </div>
+      </div>
+
+      <!-- DAY 3 -->
+      <div class="day-card">
+        <div class="day-date">
+          <div class="day-num">2</div>
+          <div class="day-month">Aug</div>
+          <div class="day-weekday">Sunday</div>
+        </div>
+        <div class="day-body">
+          <div class="day-title">Recovery + Neighborhood Wander</div>
+          <span class="day-tag tag-explore">Explore</span>
+          <ul class="day-items">
+            <li><span class="dot">●</span> Slow morning — chilaquiles or huevos rancheros at a local breakfast spot.</li>
+            <li><span class="dot">●</span> <strong>Condesa / Roma Norte walk</strong>: tree-lined streets, Art Deco buildings, independent cafés and bookshops. Low-effort, high-reward.</li>
+            <li><span class="dot">●</span> Afternoon: <strong>Coyoacán</strong> (30 min Uber south) — colonial neighborhood with artisan markets, Frida Kahlo's Casa Azul, and lively plazas. Sundays are vibrant here.</li>
+            <li><span class="dot">●</span> Evening: Dinner back in Condesa or Roma — the restaurant scene here rivals any global food city.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- DAY 4 -->
+      <div class="day-card">
+        <div class="day-date">
+          <div class="day-num">3</div>
+          <div class="day-month">Aug</div>
+          <div class="day-weekday">Monday</div>
+        </div>
+        <div class="day-body">
+          <div class="day-title">Mexico City Highlights Day</div>
+          <span class="day-tag tag-explore">Explore</span>
+          <ul class="day-items">
+            <li><span class="dot">●</span> Morning: <strong>Zócalo + Centro Histórico</strong> on foot — Catedral Metropolitana, Palacio Nacional (Rivera murals inside, free entry), Templo Mayor ruins.</li>
+            <li><span class="dot">●</span> Midday: <strong>Mercado de San Juan</strong> (gourmet market 10 min walk from Zócalo) for lunch — tuna tostadas, grasshoppers, cheeses, mezcal tasting.</li>
+            <li><span class="dot">●</span> Afternoon: <strong>Museo Nacional de Antropología</strong> in Chapultepec Park — one of the world's great museums. Allow 2–3 hours. Near Polanco and Condesa.</li>
+            <li><span class="dot">●</span> Evening: <strong>Polanco</strong> for dinner — Mexico City's upscale dining hub; try a mezcalería before dinner.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- DAY 5 -->
+      <div class="day-card">
+        <div class="day-date">
+          <div class="day-num">4</div>
+          <div class="day-month">Aug</div>
+          <div class="day-weekday">Tuesday</div>
+        </div>
+        <div class="day-body">
+          <div class="day-title">Day Trip — Choose Your Adventure</div>
+          <span class="day-tag tag-options">Choose</span>
+          <ul class="day-items">
+            <li><span class="dot">●</span> Today is your excursion day — three excellent options below. All return you to CDMX for a final evening in the city.</li>
+          </ul>
+          <div class="day-options">
+            <div class="day-options-title">⚡ Your 3 Options for Day 5</div>
+            <div class="option-item">
+              <span class="opt-label">A</span>
+              <span><strong>Teotihuacán Pyramids</strong> — ~1 hr northeast of CDMX. Climb the Pyramid of the Sun and Pyramid of the Moon. Go early (open 8am) to beat heat and crowds. Hire a guide on-site for richer context. Best if you want jaw-dropping ancient history and a physical challenge. Allow 5–6 hours total.</span>
+            </div>
+            <div class="option-item">
+              <span class="opt-label">B</span>
+              <span><strong>Xochimilco Floating Gardens</strong> — ~1 hr south. Rent a <em>trajinera</em> (colorful flat-bottom boat) and float through ancient Aztec canals with mariachis, food boats, and local Sunday festivity. Combines well with Coyoacán. Best for a more festive, social vibe.</span>
+            </div>
+            <div class="option-item">
+              <span class="opt-label">C</span>
+              <span><strong>Tepoztlán</strong> — ~80 km south (1.5 hr drive). Pueblo Mágico with a famous hilltop pyramid hike, artisan market, and excellent food. More off-the-beaten-path. Best if you want a real town feel and a moderate hike. Requires renting a car or booking a tour.</span>
+            </div>
+          </div>
+          <ul class="day-items mt-8">
+            <li><span class="dot">●</span> Evening: <strong>Last dinner in CDMX</strong> — go all out. Try Contramar (seafood), Quintonil, or a high-end tacos omakase experience.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- DAY 6 -->
+      <div class="day-card">
+        <div class="day-date">
+          <div class="day-num">5</div>
+          <div class="day-month">Aug</div>
+          <div class="day-weekday">Wednesday</div>
+        </div>
+        <div class="day-body">
+          <div class="day-title">Mexico City → Guadalajara ✈️</div>
+          <span class="day-tag tag-travel">Travel</span>
+          <span class="day-tag tag-explore">Arrive GDL</span>
+          <ul class="day-items">
+            <li><span class="dot">●</span> Morning: Light breakfast, pack up, check out.</li>
+            <li><span class="dot">●</span> Uber to Benito Juárez airport (AICM) Terminal 1 or 2 — allow 60–90 min in morning traffic.</li>
+            <li><span class="dot">●</span> Fly <strong>MEX → GDL</strong> (~1 hr). Many options throughout the day. Midday flight gives afternoon in Guadalajara.</li>
+            <li><span class="dot">●</span> Friends pick you up at GDL airport (Miguel Hidalgo y Costilla International). Head to their place near Av Río Nilo / Av Patria intersection in Zapopan — upscale and safe area.</li>
+            <li><span class="dot">●</span> Evening: Settle in, explore the neighborhood, get street tacos or birria with your hosts.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- DAYS 7–9 -->
+      <div class="day-card">
+        <div class="day-date">
+          <div class="day-num">6–8</div>
+          <div class="day-month">Aug</div>
+          <div class="day-weekday">Thu–Sat</div>
+        </div>
+        <div class="day-body">
+          <div class="day-title">Guadalajara — Three Days with Friends</div>
+          <span class="day-tag tag-explore">Explore</span>
+          <ul class="day-items">
+            <li><span class="dot">●</span> Flexible days — coordinate with friends for car-assisted outings. See the full <a href="#gdl" style="color:var(--terra)">Guadalajara Highlights</a> section below for detailed suggestions.</li>
+            <li><span class="dot">●</span> Recommended spread: 1 full day in the city (Centro + Tlaquepaque), 1 day trip (Tequila town or Lake Chapala), 1 free/flexible day.</li>
+          </ul>
+          <div class="day-options">
+            <div class="day-options-title">🗓️ Suggested 3-Day Split</div>
+            <div class="option-item"><span class="opt-label">D6</span><span><strong>Guadalajara Centro</strong>: Catedral, Instituto Cabañas (UNESCO), Tlaquepaque arts district, craft mezcal bars</span></div>
+            <div class="option-item"><span class="opt-label">D7</span><span><strong>Day Trip</strong>: Tequila town (agave fields, Herradura distillery) OR Lago de Chapala / Ajijic (Mexico's largest lake, charming lakeside town)</span></div>
+            <div class="option-item"><span class="opt-label">D8</span><span><strong>Zapopan Basilica</strong>, local market, neighborhood exploration near friends' home, farewell dinner</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DAY 10 -->
+      <div class="day-card">
+        <div class="day-date">
+          <div class="day-num">9</div>
+          <div class="day-month">Aug</div>
+          <div class="day-weekday">Sunday</div>
+        </div>
+        <div class="day-body">
+          <div class="day-title">Fly Home to NJ 🏡</div>
+          <span class="day-tag tag-travel">Travel</span>
+          <ul class="day-items">
+            <li><span class="dot">●</span> Friends drop you off at GDL airport or take an Uber (≈30–40 min from Zapopan).</li>
+            <li><span class="dot">●</span> Fly <strong>GDL → EWR</strong> (or GDL → ORD/IAH/DFW → EWR). No direct GDL–EWR exists; 1 stop is standard.</li>
+            <li><span class="dot">●</span> Arrive EWR, take NJ Transit or rideshare back to Chatham.</li>
+          </ul>
+          <div class="tip-box">💡 U.S. Customs re-entry: Use the CBP Mobile Passport or Global Entry (highly recommended for frequent travelers) to speed up re-entry at EWR.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FLIGHTS -->
+<section id="flights">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Getting There</span>
+      <h2 class="section-title">Flights</h2>
+    </div>
+
+    <div style="display:grid; gap:24px;">
+
+      <!-- Leg 1 -->
+      <div class="flight-card">
+        <div class="flight-route">
+          <div>
+            <div class="flight-iata">EWR</div>
+            <div style="font-size:0.75rem; color:var(--muted)">Newark Liberty</div>
+          </div>
+          <div class="flight-arrow">✈ ─────</div>
+          <div style="text-align:right">
+            <div class="flight-iata">MEX</div>
+            <div style="font-size:0.75rem; color:var(--muted)">Mexico City</div>
+          </div>
+        </div>
+        <div class="flight-meta">📅 Friday, July 31 · 2026 &nbsp;|&nbsp; ⏱ ~5h 30m direct &nbsp;|&nbsp; 💺 Economy or Premium Economy</div>
+        <div class="flight-opts">
+          <div class="flight-opt">
+            <div class="flight-opt-airline">✈ United Airlines (UA)</div>
+            <div class="flight-opt-detail">EWR → MEX direct. Multiple daily departures. Convenient from Chatham. Check UA.com or Google Flights for Aug 2026 schedule. ~$280–$450 economy.</div>
+          </div>
+          <div class="flight-opt">
+            <div class="flight-opt-airline">✈ Aeromexico (AM)</div>
+            <div class="flight-opt-detail">EWR → MEX direct. Mexico's flag carrier, flies this route daily. Often competitive pricing. ~$260–$420 economy.</div>
+          </div>
+          <div class="flight-opt">
+            <div class="flight-opt-airline">✈ American Airlines (AA) via JFK</div>
+            <div class="flight-opt-detail">JFK → MEX direct (AA or Iberia codeshare). JFK is 45–60 min from Chatham but broader schedule options.</div>
+          </div>
+        </div>
+        <div class="tip-box mt-16">💡 From Chatham, NJ: NJ Transit to Penn Station → AirTrain to EWR takes ~50 min and costs ~$15. Easiest option. Rideshare to EWR ~$50–$80.</div>
+      </div>
+
+      <!-- Leg 2 -->
+      <div class="flight-card">
+        <div class="flight-route">
+          <div>
+            <div class="flight-iata">MEX</div>
+            <div style="font-size:0.75rem; color:var(--muted)">Mexico City</div>
+          </div>
+          <div class="flight-arrow">✈ ─────</div>
+          <div style="text-align:right">
+            <div class="flight-iata">GDL</div>
+            <div style="font-size:0.75rem; color:var(--muted)">Guadalajara</div>
+          </div>
+        </div>
+        <div class="flight-meta">📅 Wednesday, August 5 · 2026 &nbsp;|&nbsp; ⏱ ~1 hour &nbsp;|&nbsp; Multiple flights daily</div>
+        <div class="flight-opts">
+          <div class="flight-opt">
+            <div class="flight-opt-airline">✈ Volaris (Y4)</div>
+            <div class="flight-opt-detail">Mexico's largest ultra-low-cost carrier. MEX → GDL multiple times per day. ~$40–$90 USD per person. Book direct at volaris.com for cheapest fares.</div>
+          </div>
+          <div class="flight-opt">
+            <div class="flight-opt-airline">✈ Viva Aerobus (VB)</div>
+            <div class="flight-opt-detail">Another ULCC with frequent MEX–GDL routes. Similar pricing to Volaris. Good option if Volaris is sold out.</div>
+          </div>
+          <div class="flight-opt">
+            <div class="flight-opt-airline">✈ Aeromexico (AM)</div>
+            <div class="flight-opt-detail">More expensive (~$80–$150) but if already on an Aeromexico itinerary, can bundle for convenience.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Leg 3 -->
+      <div class="flight-card">
+        <div class="flight-route">
+          <div>
+            <div class="flight-iata">GDL</div>
+            <div style="font-size:0.75rem; color:var(--muted)">Guadalajara</div>
+          </div>
+          <div class="flight-arrow">✈ ─────</div>
+          <div style="text-align:right">
+            <div class="flight-iata">EWR</div>
+            <div style="font-size:0.75rem; color:var(--muted)">Newark Liberty</div>
+          </div>
+        </div>
+        <div class="flight-meta">📅 Sunday, August 9 · 2026 &nbsp;|&nbsp; ⏱ ~5–7h with 1 stop &nbsp;|&nbsp; No direct GDL–EWR exists</div>
+        <div class="flight-opts">
+          <div class="flight-opt">
+            <div class="flight-opt-airline">✈ United via Houston (IAH)</div>
+            <div class="flight-opt-detail">GDL → IAH → EWR. United's most common routing. Clean connection, often ~5.5h total. Best option for EWR arrival.</div>
+          </div>
+          <div class="flight-opt">
+            <div class="flight-opt-airline">✈ American via Dallas (DFW) or Chicago (ORD)</div>
+            <div class="flight-opt-detail">GDL → DFW/ORD → EWR or JFK. Multiple options. DFW hub has excellent GDL connections. JFK arrival also viable.</div>
+          </div>
+          <div class="flight-opt">
+            <div class="flight-opt-airline">✈ Aeromexico via Mexico City (MEX)</div>
+            <div class="flight-opt-detail">GDL → MEX → JFK/EWR. Adds a Mexico City layover but competitive pricing, especially if you've already flown AM inbound.</div>
+          </div>
+        </div>
+        <div class="tip-box mt-16">💡 Book all three legs together on Google Flights or use a single carrier (United or American) for the international legs to get better rebooking options if things go wrong. July/August is peak travel — book early.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- HOTELS -->
+<section id="hotels">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Mexico City · 5 Nights</span>
+      <h2 class="section-title">Where to Stay</h2>
+    </div>
+    <p class="text-muted" style="margin-bottom:28px;">You're in Mexico City nights Jul 31–Aug 4 (check in Jul 31, check out Aug 5). The wedding is in Centro Histórico, but the most comfortable base for exploration and safety is <strong>Condesa, Roma Norte, or Polanco</strong>. All are 15–20 min Uber from the venue. Options below range from boutique-chic to full luxury.</p>
+
+    <div class="cards-grid">
+
+      <div class="hotel-card">
+        <div class="hotel-thumb" style="background:linear-gradient(135deg,#C4553A22,#D4AF3722)">🏨</div>
+        <div class="hotel-body">
+          <div class="hotel-name">Condesa DF</div>
+          <div class="hotel-neighborhood">La Condesa</div>
+          <div class="hotel-stars">★★★★★</div>
+          <div class="hotel-tags">
+            <span class="hotel-tag">Design Hotel</span>
+            <span class="hotel-tag">Rooftop</span>
+            <span class="hotel-tag">Trendy</span>
+          </div>
+          <div class="hotel-desc">Art Deco building with stunning rooftop bar. In the heart of Condesa's café-and-park culture. A favorite of design-forward travelers. Book well in advance.</div>
+          <div class="hotel-price">💰 ~$200–$280/night per room</div>
+        </div>
+      </div>
+
+      <div class="hotel-card">
+        <div class="hotel-thumb" style="background:linear-gradient(135deg,#2A5C3F22,#C49A3C22)">🏨</div>
+        <div class="hotel-body">
+          <div class="hotel-name">Hotel Carlota</div>
+          <div class="hotel-neighborhood">Santa María la Ribera / Cuauhtémoc</div>
+          <div class="hotel-stars">★★★★</div>
+          <div class="hotel-tags">
+            <span class="hotel-tag">Pool</span>
+            <span class="hotel-tag">Boutique</span>
+            <span class="hotel-tag">Value</span>
+          </div>
+          <div class="hotel-desc">Mid-century modern boutique with a gorgeous courtyard pool and strong brunch scene. Beloved by locals and visitors alike. Between Roma and Polanco.</div>
+          <div class="hotel-price">💰 ~$140–$190/night per room</div>
+        </div>
+      </div>
+
+      <div class="hotel-card">
+        <div class="hotel-thumb" style="background:linear-gradient(135deg,#1C2B3A22,#C4553A22)">🏨</div>
+        <div class="hotel-body">
+          <div class="hotel-name">W Mexico City</div>
+          <div class="hotel-neighborhood">Polanco</div>
+          <div class="hotel-stars">★★★★★</div>
+          <div class="hotel-tags">
+            <span class="hotel-tag">Luxury</span>
+            <span class="hotel-tag">Spa</span>
+            <span class="hotel-tag">Nightlife</span>
+          </div>
+          <div class="hotel-desc">Full-service luxury in Polanco — CDMX's most upscale neighborhood. Steps from Presidente Masaryk and Parque Lincoln. Great for the night-before-wedding energy.</div>
+          <div class="hotel-price">💰 ~$250–$380/night per room</div>
+        </div>
+      </div>
+
+      <div class="hotel-card">
+        <div class="hotel-thumb" style="background:linear-gradient(135deg,#C49A3C22,#2A5C3F22)">🏨</div>
+        <div class="hotel-body">
+          <div class="hotel-name">Casa Decu</div>
+          <div class="hotel-neighborhood">Roma Norte</div>
+          <div class="hotel-stars">★★★★</div>
+          <div class="hotel-tags">
+            <span class="hotel-tag">Boutique</span>
+            <span class="hotel-tag">Quiet</span>
+            <span class="hotel-tag">Local Feel</span>
+          </div>
+          <div class="hotel-desc">Intimate boutique in a converted Roma mansion. Perfect if you want to feel embedded in the neighborhood. Excellent breakfast and personal service. Very limited rooms — book early.</div>
+          <div class="hotel-price">💰 ~$130–$180/night per room</div>
+        </div>
+      </div>
+
+      <div class="hotel-card">
+        <div class="hotel-thumb" style="background:linear-gradient(135deg,#B84C2E22,#1C2B3A22)">🏛️</div>
+        <div class="hotel-body">
+          <div class="hotel-name">Gran Hotel Ciudad de México</div>
+          <div class="hotel-neighborhood">Centro Histórico</div>
+          <div class="hotel-stars">★★★★</div>
+          <div class="hotel-tags">
+            <span class="hotel-tag">Historic</span>
+            <span class="hotel-tag">Walkable to venue</span>
+            <span class="hotel-tag">Stunning lobby</span>
+          </div>
+          <div class="hotel-desc">Legendary Art Nouveau hotel directly on the Zócalo — iconic Tiffany stained-glass ceiling. Walking distance to Casino Español. Trade-off: Centro can be noisier and more chaotic than Condesa/Roma.</div>
+          <div class="hotel-price">💰 ~$120–$200/night per room</div>
+        </div>
+      </div>
+
+      <div class="hotel-card">
+        <div class="hotel-thumb" style="background:linear-gradient(135deg,#3D7A5622,#D4AF3722)">🏨</div>
+        <div class="hotel-body">
+          <div class="hotel-name">Airbnb / VRBO Option</div>
+          <div class="hotel-neighborhood">Condesa or Roma Norte</div>
+          <div class="hotel-stars">⭐ Varies</div>
+          <div class="hotel-tags">
+            <span class="hotel-tag">2BR apartment</span>
+            <span class="hotel-tag">Kitchen access</span>
+            <span class="hotel-tag">More space</span>
+          </div>
+          <div class="hotel-desc">A 2-bedroom apartment in Roma or Condesa can be excellent value for two brothers. More privacy, shared living space for the nights you're not out late. Look for Superhosts with 50+ reviews.</div>
+          <div class="hotel-price">💰 ~$100–$180/night total (split)</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- MEXICO CITY HIGHLIGHTS -->
+<section id="cdmx">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Days 2–5</span>
+      <h2 class="section-title">Mexico City Highlights</h2>
+    </div>
+
+    <div class="highlights-grid">
+      <div class="highlight">
+        <div class="highlight-icon">🏛️</div>
+        <div>
+          <div class="highlight-badge badge-must">Must-Do</div>
+          <div class="highlight-name">Museo Nacional de Antropología</div>
+          <div class="highlight-desc">World-class. The Aztec Sun Stone alone is worth the trip. Allow 3 hours minimum. Located in Bosque de Chapultepec. Closes Mondays.</div>
+        </div>
+      </div>
+      <div class="highlight">
+        <div class="highlight-icon">🌋</div>
+        <div>
+          <div class="highlight-badge badge-day">Day Trip</div>
+          <div class="highlight-name">Teotihuacán Pyramids</div>
+          <div class="highlight-desc">Climb the Pyramid of the Sun (~65m). Go at 8am opening to avoid crowds and heat. Book a guide locally (~$20 USD/hr). 1 hr northeast of CDMX.</div>
+        </div>
+      </div>
+      <div class="highlight">
+        <div class="highlight-icon">🎨</div>
+        <div>
+          <div class="highlight-badge badge-must">Must-Do</div>
+          <div class="highlight-name">Palacio de Bellas Artes</div>
+          <div class="highlight-desc">Stunning Art Nouveau/Art Deco exterior. Houses murals by Rivera, Orozco, and Siqueiros inside. Free grounds, small entrance fee for galleries.</div>
+        </div>
+      </div>
+      <div class="highlight">
+        <div class="highlight-icon">🏘️</div>
+        <div>
+          <div class="highlight-badge badge-must">Must-Do</div>
+          <div class="highlight-name">Coyoacán</div>
+          <div class="highlight-desc">Frida Kahlo's Casa Azul (book tickets online in advance — sells out!). Lively plazas, artisan market on weekends, incredible street food.</div>
+        </div>
+      </div>
+      <div class="highlight">
+        <div class="highlight-icon">🛶</div>
+        <div>
+          <div class="highlight-badge badge-day">Half Day</div>
+          <div class="highlight-name">Xochimilco Canals</div>
+          <div class="highlight-desc">Float through ancient Aztec waterways on a painted <em>trajinera</em>. Hire a mariachi boat to pull up alongside. Pure fun. Best on weekends.</div>
+        </div>
+      </div>
+      <div class="highlight">
+        <div class="highlight-icon">🥘</div>
+        <div>
+          <div class="highlight-badge badge-food">Eat</div>
+          <div class="highlight-name">Mercado de San Juan</div>
+          <div class="highlight-desc">Gourmet indoor market in Centro. Oysters, tuna tostadas, grasshopper tacos, aged cheeses, and excellent mezcal bars. Open daily.</div>
+        </div>
+      </div>
+      <div class="highlight">
+        <div class="highlight-icon">🌮</div>
+        <div>
+          <div class="highlight-badge badge-food">Eat</div>
+          <div class="highlight-name">Tacos al Pastor · El Huequito</div>
+          <div class="highlight-desc">Since 1959. Best <em>al pastor</em> in CDMX (hotly debated, but a top contender). In Centro, grab a dozen tacos for $4 USD. Stand and eat like a local.</div>
+        </div>
+      </div>
+      <div class="highlight">
+        <div class="highlight-icon">🥂</div>
+        <div>
+          <div class="highlight-badge badge-food">Drink</div>
+          <div class="highlight-name">Mezcal Bars — La Clandestina</div>
+          <div class="highlight-desc">Classic mezcalería in Condesa. Excellent selection, knowledgeable staff (in Spanish — you're covered!), and free orange slices + sal de gusano. Try artisanal Oaxacan varieties.</div>
+        </div>
+      </div>
+      <div class="highlight">
+        <div class="highlight-icon">🛍️</div>
+        <div>
+          <div class="highlight-badge badge-must">Experience</div>
+          <div class="highlight-name">Paseo de la Reforma</div>
+          <div class="highlight-desc">CDMX's grand boulevard lined with monuments (Ángel de la Independencia). On Sundays it's car-free and taken over by cyclists and joggers — great morning run.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tip-box" style="margin-top:28px;">
+      🌧️ <strong>August weather in CDMX:</strong> Mexico City's rainy season. Expect warm mornings (~22°C/72°F) with afternoon thunderstorms most days (~3–5pm). Plan outdoor sightseeing in the mornings; museums and indoor spots for afternoons. Carry a light rain jacket or foldable umbrella. The rain usually passes quickly.
+    </div>
+  </div>
+</section>
+
+<!-- GUADALAJARA -->
+<section id="gdl">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Days 6–9 · With Friends</span>
+      <h2 class="section-title">Guadalajara Highlights</h2>
+    </div>
+    <p class="text-muted" style="margin-bottom: 28px;">You're staying near <strong>Av Río Nilo / Av Patria in Zapopan</strong> — a safe, well-connected suburb northwest of central Guadalajara. With your friends' car, you have easy access to everything. Below is a curated list to share with your hosts as inspiration.</p>
+
+    <div class="highlights-grid">
+      <div class="highlight">
+        <div class="highlight-icon">🏛️</div>
+        <div>
+          <div class="highlight-badge badge-must">UNESCO</div>
+          <div class="highlight-name">Instituto Cultural Cabañas</div>
+          <div class="highlight-desc">Former orphanage turned world-class museum. José Clemente Orozco's epic fresco <em>El Hombre de Fuego</em> covers the dome ceiling. One of Mexico's greatest cultural treasures. UNESCO World Heritage Site.</div>
+        </div>
+      </div>
+      <div class="highlight">
+        <div class="highlight-icon">⛪</div>
+        <div>
+          <div class="highlight-badge badge-must">Must-Do</div>
+          <div class="highlight-name">Centro Histórico + Catedral</div>
+          <div class="highlight-desc">Guadalajara's Gothic-Baroque cathedral flanked by four plazas. The historic center is walkable, full of life, and best explored on foot in the morning. Pair with the nearby Teatro Degollado.</div>
+        </div>
+      </div>
+      <div class="highlight">
+        <div class="highlight-icon">🎨</div>
+        <div>
+          <div class="highlight-badge badge-must">Must-Do</div>
+          <div class="highlight-name">Tlaquepaque</div>
+          <div class="highlight-desc">Artisan village (now absorbed by the city) packed with galleries, pottery studios, glassblowers, and tequila bars. El Parián courtyard is perfect for afternoon drinks. 30 min from friends' place.</div>
+        </div>
+      </div>
+      <div class="highlight">
+        <div class="highlight-icon">🥃</div>
+        <div>
+          <div class="highlight-badge badge-day">Day Trip</div>
+          <div class="highlight-name">Tequila Town</div>
+          <div class="highlight-desc">~1 hour west. Tour the blue agave fields and a distillery (Herradura, Sauza, or Cazadores). Take the Tequila Express train from Guadalajara on Saturdays for the full experience (reserve in advance).</div>
+        </div>
+      </div>
+      <div class="highlight">
+        <div class="highlight-icon">🌊</div>
+        <div>
+          <div class="highlight-badge badge-day">Day Trip</div>
+          <div class="highlight-name">Lago de Chapala + Ajijic</div>
+          <div class="highlight-desc">Mexico's largest lake, ~45 min south. Ajijic is a charming expat/artist village on the lakefront with great restaurants, cobblestone streets, and a relaxed vibe. Beautiful for a half-day.</div>
+        </div>
+      </div>
+      <div class="highlight">
+        <div class="highlight-icon">⛪</div>
+        <div>
+          <div class="highlight-badge badge-must">Near You</div>
+          <div class="highlight-name">Basílica de Zapopan</div>
+          <div class="highlight-desc">Important pilgrimage site just 15 min from your friends' place. Baroque facade, ornate interior, and the surrounding plaza is lively with street food and craft vendors.</div>
+        </div>
+      </div>
+      <div class="highlight">
+        <div class="highlight-icon">🥩</div>
+        <div>
+          <div class="highlight-badge badge-food">Must Eat</div>
+          <div class="highlight-name">Birria de Res Tapatía</div>
+          <div class="highlight-desc">Guadalajara is the birthplace of birria — slow-braised beef (or goat) tacos dipped in consommé. Find a local <em>birrería</em> for Sunday morning birria. Life-changing.</div>
+        </div>
+      </div>
+      <div class="highlight">
+        <div class="highlight-icon">🥖</div>
+        <div>
+          <div class="highlight-badge badge-food">Local Classic</div>
+          <div class="highlight-name">Tortas Ahogadas</div>
+          <div class="highlight-desc">GDL's iconic sandwich — braised pork in a crusty roll, drowned in spicy tomato-chile sauce. Messy and magnificent. Try them at Mercado San Juan de Dios or a local joint.</div>
+        </div>
+      </div>
+      <div class="highlight">
+        <div class="highlight-icon">🎶</div>
+        <div>
+          <div class="highlight-badge badge-must">Culture</div>
+          <div class="highlight-name">Mariachi + Nightlife</div>
+          <div class="highlight-desc">Guadalajara is the birthplace of mariachi. Ask your friends about live mariachi spots — the experience of sipping tequila while a full mariachi ensemble plays is quintessentially Jalisco.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tip-box" style="margin-top:28px;">
+      🚗 <strong>With a car:</strong> Your friends' vehicle is a major asset in GDL. The city has limited public transit compared to CDMX. Uber works well in the city center, but for the Tequila day trip and Chapala, you'll want the car. The Patria/Río Nilo area has excellent local eats within walking distance — let your hosts lead the way on neighborhood spots.
+    </div>
+  </div>
+</section>
+
+<!-- PRACTICAL INFO -->
+<section id="practical">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Know Before You Go</span>
+      <h2 class="section-title">Practical Information</h2>
+    </div>
+
+    <div class="practical-grid">
+
+      <div class="pcard">
+        <div class="pcard-header">
+          <div class="pcard-icon">📱</div>
+          <div class="pcard-title">eSIM &amp; Connectivity</div>
+        </div>
+        <div class="pcard-items">
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Best option:</strong> Purchase an eSIM before you depart via <strong>Airalo</strong> (app), <strong>Holafly</strong>, or <strong>Nomad</strong>. Activate as soon as you land for seamless data. Costs ~$15–$25 for 10 days of data.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Local SIM option:</strong> Buy a <strong>Telcel</strong> SIM at the Mexico City airport arrivals hall (~200 MXN / ~$12 USD for a 1GB/30-day plan). Telcel has the best national coverage. Bring your unlocked phone.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>AT&T Mexico</strong> is also available at the airport and decent in major cities.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span>Both of you should get separate data plans — don't rely on hotspotting for navigation all trip.</span></div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <div class="pcard-header">
+          <div class="pcard-icon">💵</div>
+          <div class="pcard-title">Cash &amp; Cards</div>
+        </div>
+        <div class="pcard-items">
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Currency:</strong> Mexican Peso (MXN). As of mid-2025, ~17–18 MXN per USD (check the rate closer to your trip).</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>ATMs:</strong> Use bank ATMs (Banamex, HSBC, BBVA, Santander) rather than standalone kiosks. Decline the ATM's own exchange rate and let your bank convert. Withdraw in larger amounts to minimize fees.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>How much cash:</strong> Keep 500–1,000 MXN on hand (~$30–$60) for street food, taxis, tips, and markets. Cards accepted widely at restaurants and hotels in tourist areas.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Cards:</strong> Visa and Mastercard accepted most places. Amex is spotty. Charles Schwab debit card is ideal — refunds all ATM fees globally.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span>Markets, street food, and small taquerías are <strong>cash only</strong>. Always have some pesos on you.</span></div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <div class="pcard-header">
+          <div class="pcard-icon">🍽️</div>
+          <div class="pcard-title">Tipping Culture</div>
+        </div>
+        <div class="pcard-items">
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Restaurants:</strong> 10–15% is standard; 15–20% for excellent service. Check if <em>propina</em> is already included (increasingly common at tourist restaurants).</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Bars:</strong> Tip the bartender 10–15 MXN per drink or round it up generously.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Uber / rideshare:</strong> Not mandatory in the app, but tipping drivers in cash (10–20 MXN) is appreciated, especially on longer rides.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Hotel staff:</strong> 20–50 MXN for bellhops and housekeeping daily. Leave daily (staff may rotate).</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Tour guides / museum staff:</strong> 50–100 MXN for short services; more for multi-hour guides.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Street food stalls:</strong> Not expected but rounding up to the nearest 5 or 10 MXN is kind.</span></div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <div class="pcard-header">
+          <div class="pcard-icon">🛡️</div>
+          <div class="pcard-title">Safety</div>
+        </div>
+        <div class="pcard-items">
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Mexico City:</strong> The neighborhoods you'll be in — <strong>Condesa, Roma, Polanco, Centro Histórico (daytime)</strong> — are among the city's safest and most visited. Exercise normal city awareness (no flashy jewelry, watch your phone).</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Always use Uber</strong> in CDMX rather than street taxis or unmarked cars. Never enter an unlicensed vehicle.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Guadalajara:</strong> Your friends' area near Patria/Río Nilo is a safe, upscale Zapopan neighborhood. Ask your hosts for any specific local advisories.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Late nights:</strong> Both of you are fit, bilingual, and street-smart — significant advantages. Still: share your location with a contact at home; stick together after midnight; know the emergency number is <strong>911</strong> in Mexico.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Valuables:</strong> Use hotel safes for passports and extras. Carry a photo of your passport page instead.</span></div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <div class="pcard-header">
+          <div class="pcard-icon">🚗</div>
+          <div class="pcard-title">Getting Around CDMX</div>
+        </div>
+        <div class="pcard-items">
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Uber</strong> is excellent, safe, and affordable in CDMX. ~$3–$8 for most trips within tourist zones. Essential for nighttime travel.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Metro:</strong> Extensive and only 5 MXN per ride. Useful for longer crosstown trips during daytime. Can get crowded and occasionally pickpockety — keep bag in front.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Metrobus:</strong> Bus rapid transit lines are useful and easy to navigate. Uses a card you load with pesos.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Walking:</strong> Condesa, Roma, and Polanco are all very walkable within each neighborhood. Bring good walking shoes — the uneven sidewalks are legendary.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Airport taxis (AICM):</strong> On arrival, use the <em>official authorized taxi</em> booth inside the terminal — buy a fixed-rate ticket by zone. Or use Uber from the designated rideshare area outside.</span></div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <div class="pcard-header">
+          <div class="pcard-icon">🌡️</div>
+          <div class="pcard-title">Weather &amp; What to Pack</div>
+        </div>
+        <div class="pcard-items">
+          <div class="pcard-item"><span class="pi">→</span><span><strong>CDMX in August:</strong> Rainy season. Warm days (22–25°C / 72–77°F), cool evenings (~16–18°C / 60–64°F). Afternoon thunderstorms most days.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Guadalajara in August:</strong> Warmer and lower altitude (1,566m vs CDMX's 2,240m). Days ~28–32°C (82–90°F), evenings still pleasant. Also rainy season.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Pack:</strong> Light breathable clothes + 1–2 smart casual outfits for the wedding. A foldable rain jacket or travel umbrella is essential. Comfortable walking shoes.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Wedding attire:</strong> Smart formal — blazer, dress trousers, dress shoes for the men. Pack one formal outfit — Mexicans dress up for weddings.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Altitude (CDMX):</strong> 2,240m (7,350 ft). Take it easy the first day: hydrate more, drink alcohol slowly, and expect earlier fatigue. You'll acclimate by Day 2.</span></div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <div class="pcard-header">
+          <div class="pcard-icon">🏥</div>
+          <div class="pcard-title">Health &amp; Documents</div>
+        </div>
+        <div class="pcard-items">
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Travel insurance:</strong> Strongly recommended. Look at Faye, World Nomads, or through your credit card's travel benefit. Covers medical, trip interruption, and lost luggage.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Montezuma's Revenge:</strong> Eat at reputable establishments. Stick to bottled or filtered water. Avoid ice at street stalls. Bring Pepto-Bismol tablets and electrolyte packets.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>US citizens:</strong> No visa required for Mexico. Your passport must be valid for the duration of your stay. Fill out the <em>Forma Migratoria Múltiple</em> (FMM) on the plane — now often done digitally on the airline's app.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>STEP:</strong> Register with the <a href="https://step.state.gov" target="_blank" style="color:var(--terra)">US State Department's STEP program</a> for emergency alerts and contact if something happens abroad.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Pharmacies:</strong> Farmacia del Ahorro and Farmacia Guadalajara are on nearly every corner in Mexico and carry most medications cheaply, often without a prescription.</span></div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <div class="pcard-header">
+          <div class="pcard-icon">🗣️</div>
+          <div class="pcard-title">Language &amp; Culture Tips</div>
+        </div>
+        <div class="pcard-items">
+          <div class="pcard-item"><span class="pi">→</span><span><strong>You're already set:</strong> Your bilingual Spanish will open enormous doors. Locals immediately appreciate and warm to visitors who speak Spanish fluently — you'll get the real Mexico, not the tourist version.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Mexican Spanish nuances:</strong> Use <em>usted</em> with older locals initially; switch to <em>tú</em> when they do. <em>¿Mande?</em> = "Pardon me?" — very common in Mexico.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Bargaining:</strong> Expected at artisan markets (Coyoacán, Tlaquepaque), not at fixed-price shops or restaurants.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Time culture:</strong> Things run on "Mexican time" — social events often start 30–60 min late. For the wedding, however, be on time for the ceremony itself.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Photography:</strong> Always ask before photographing indigenous vendors or people in indigenous dress. <em>"¿Le puedo tomar una foto?"</em></span></div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Quick Reference Table -->
+    <div style="margin-top: 40px;">
+      <h3 style="font-family:'Cormorant Garamond',serif; font-size:1.4rem; margin-bottom:16px; color:var(--ink);">Quick Reference</h3>
+      <div style="background:var(--card-bg); border:1px solid var(--card-border); border-radius:12px; overflow:hidden;">
+        <table>
+          <thead>
+            <tr>
+              <th>Topic</th>
+              <th>Key Info</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Emergency / Police</strong></td><td>911 (works nationwide in Mexico)</td></tr>
+            <tr><td><strong>US Embassy CDMX</strong></td><td>Paseo de la Reforma 305, Cuauhtémoc · +52 55 5080-2000</td></tr>
+            <tr><td><strong>US Consulate GDL</strong></td><td>Progreso 175, Col. Americana · +52 33 3268-2100</td></tr>
+            <tr><td><strong>CDMX Airport (AICM)</strong></td><td>Terminal 1 (most intl.) &amp; Terminal 2 (Aeromexico/Delta). Use Uber from T1 app zone or official taxi booth.</td></tr>
+            <tr><td><strong>GDL Airport (MMI)</strong></td><td>Miguel Hidalgo y Costilla International. ~30 min from Zapopan/Patria area.</td></tr>
+            <tr><td><strong>Currency</strong></td><td>1 USD ≈ 17–18 MXN (verify before travel)</td></tr>
+            <tr><td><strong>Electrical</strong></td><td>Same as USA — Type A/B, 120V, 60Hz. No adapters needed.</td></tr>
+            <tr><td><strong>Drinking water</strong></td><td>Do NOT drink tap water. Bottled water (<em>agua de garrafón</em>) provided at most hotels.</td></tr>
+            <tr><td><strong>Rideshare</strong></td><td>Uber, Didi, and InDriver all work in CDMX and GDL. Always use app-based rides.</td></tr>
+            <tr><td><strong>Tipping at restaurants</strong></td><td>10–15% (cash preferred). Check the bill — some add <em>propina sugerida</em> automatically.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-title">¡Buen viaje! 🇲🇽</div>
+  <p class="footer-note">Mexico City · Guadalajara · July 31 – August 9, 2026.<br>All prices are approximate estimates as of early 2026. Book flights and hotels early — summer is peak season. Que lo pasen increíble en la boda y en sus aventuras.</p>
+  <p style="margin-top:16px; font-size:0.72rem; color:var(--muted); opacity:0.6;">Trip plan generated for Michael &amp; brother. Information subject to change — always verify travel advisories, visa requirements, and bookings independently.</p>
+</footer>
+
+<script>
+  // Intersection observer for day cards fade-in
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('visible'), i * 60);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.day-card').forEach(el => observer.observe(el));
+
+  // Active nav highlighting
+  const sections = document.querySelectorAll('section[id], div[id]');
+  const navLinks = document.querySelectorAll('nav a');
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navLinks.forEach(a => {
+          a.style.color = '';
+          a.style.borderBottomColor = 'transparent';
+        });
+        const active = document.querySelector(`nav a[href="#${entry.target.id}"]`);
+        if (active) {
+          active.style.color = 'var(--terra)';
+          active.style.borderBottomColor = 'var(--terra)';
+        }
+      }
+    });
+  }, { rootMargin: '-30% 0px -60% 0px' });
+
+  sections.forEach(s => io.observe(s));
+</script>
+
+</body>
+</html>
